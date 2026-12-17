@@ -83,8 +83,6 @@ oaiq("init", { pixelId: PIXEL_ID, debug: DEBUG });
   var p = location.pathname;
   var path = p.replace(/\/$/, "/index.html").split("/").pop() || "index.html";
   var id = path.replace(/\.html$/, "") || "index";
-  // /live is a folder with its own index.html — name it for what it is
-  if (/\/live\/?$/.test(p) || /\/live\/index\.html$/.test(p)) id = "live";
   oaiq("measure", "page_viewed", {
     type: "contents",
     contents: [{ id: id, name: document.title, content_type: "page" }]
@@ -105,8 +103,8 @@ window.addEventListener("message", function (e) {
 
 /* ---- conversions ----------------------------------------------
    Reported to OpenAI and GA4 together so the two can be
-   reconciled. Booking and registration both happen on Zoom, off
-   our domain, so the click is the last measurable signal. */
+   reconciled. Booking happens on Zoom, off our domain, so the
+   click is the last measurable signal. */
 document.addEventListener("click", function (e) {
   var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
   if (!a) return;
@@ -116,9 +114,6 @@ document.addEventListener("click", function (e) {
   if (href.indexOf("/book") > -1 || href.indexOf("scheduler.zoom.us") > -1) {
     // intent only — the completed booking fires from /book via postMessage
     ga("event", "book_page_click", { link_url: href });
-  } else if (href.indexOf("zoom.us/webinar/register") > -1) {
-    oaiq("measure", "registration_completed", { type: "customer_action" });
-    ga("event", "live_register_click", { link_url: href });
   } else if (href.indexOf("mailto:") === 0) {
     oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "email_clicked" });
     ga("event", "email_click");
