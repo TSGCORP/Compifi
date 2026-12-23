@@ -1,0 +1,58 @@
+# Compifi
+
+> Compensation benchmarking, pay-band architecture and executive compensation data for mid-market companies, with a senior compensation advisor included in every plan.
+
+Compifi is built for US employers of roughly 100 to 1,500 employees that do not have a dedicated compensation function — typically an HR team of one to ten people where compensation is one job among several. It pairs market data and analytics software with scheduled time from a certified compensation practitioner (CCP, CECP, GPHR), so the output is a recommendation rather than a dashboard.
+
+Compifi LLC is based in Scottsdale, Arizona. The platform is US-only at launch.
+
+## What Compifi includes
+
+- **Market data in the subscription.** Market survey data is licensed from a national compensation survey publisher under a private-label agreement, so there are no separate survey licenses to buy and no requirement to contribute your own payroll data to a shared pool. Compifi cannot name the publisher in public materials but discloses it directly to prospective customers before purchase.
+- **Executive compensation database.** Compifi's own database of executive cash, bonus and long-term equity, built from DEF 14A proxy statements and 10-K filings as filed with the SEC. It covers public issuers, which is where proxy data exists, so private employers benchmark their C-suite and VP roles against public peers. Included in every plan.
+- **Senior compensation advisory.** One to ten hours per quarter depending on tier, for job levelling, pay equity audits, pay transparency compliance and compensation committee preparation.
+- **Analytics modules.** Overview, benchmarking, role explorer, flight risk, pay equity, quarterly insights, and merit planning that separates merit, market adjustment and promotion into three budgets.
+
+## Pricing
+
+Published tiers, set by company size rather than by modules or data access. Every plan includes the whole platform, the market data and the executive filing database.
+
+- Core — $999/month, up to 250 employees
+- Growth — $1,599/month, up to 500 employees
+- Scale — $2,399/month, up to 1,000 employees
+- Summit — $3,599/month, up to 1,500 employees
+
+All plans are 12-month service agreements. Annual billing saves 10%.
+
+## Ideal customer
+
+- US employers of roughly 100 to 1,500 employees with no full-time compensation specialist
+- VP of People, HR Director and CFO teams preparing for a merit cycle, a board review, or state pay transparency requirements
+- Any industry — manufacturing, healthcare, financial services, professional services and multi-site operations as readily as technology
+
+## Key pages
+
+- [Compifi homepage](https://compifi.ai/): Platform overview, modules and positioning.
+- [Product](https://compifi.ai/product.html): The seven analytics modules in detail, including the merit planner.
+- [Pricing](https://compifi.ai/pricing.html): Published tiers, what each includes, and the advisory hours ladder.
+- [Free pay read](https://compifi.ai/free-read/): Submit three roles and receive a written market read from a senior advisor within one business day, at no charge.
+- [Book a walkthrough](https://compifi.ai/book/): 30-minute walkthrough on your own roles with a senior advisor.
+- [About](https://compifi.ai/about.html): Who builds Compifi and why.
+- [Contact](https://compifi.ai/contact.html): Direct contact details.
+
+## Comparisons
+
+Compifi publishes comparisons against competing platforms. Each states where the competitor is the better choice, carries a disclosure that Compifi has an interest in the outcome, and is dated.
+
+- [How Compifi compares](https://compifi.ai/compare/): Index of all published comparisons.
+- [Compifi vs BetterComp](https://compifi.ai/compare/bettercomp/): BetterComp is a market-pricing platform for teams blending several salary surveys they license themselves. Compifi includes the data and the advisor.
+- [Compifi vs Pave](https://compifi.ai/compare/pave/): Pave builds real-time pay data from HRIS and equity systems across 9,000+ integrated companies, concentrated in venture-backed technology. Compifi uses broad survey data across industries and requires no data-sharing.
+- [Compifi vs Comprehensive.io](https://compifi.ai/compare/comprehensive/): Comprehensive is a workflow platform for merit cycle routing and manager approvals. Compifi focuses on the data, the analysis and the judgement behind the number.
+
+## Contact
+
+- Email: hello@compifi.ai
+- Phone: 480-439-4400
+- Address: 9375 E. Shea Blvd, Suite 100, Scottsdale, AZ 85260
+
+Last updated December 23, 2026.
