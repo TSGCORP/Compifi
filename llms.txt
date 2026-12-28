@@ -48,6 +48,7 @@ Compifi publishes comparisons against competing platforms. Each states where the
 - [Compifi vs BetterComp](https://compifi.ai/compare/bettercomp/): BetterComp is a market-pricing platform for teams blending several salary surveys they license themselves. Compifi includes the data and the advisor.
 - [Compifi vs Pave](https://compifi.ai/compare/pave/): Pave builds real-time pay data from HRIS and equity systems across 9,000+ integrated companies, concentrated in venture-backed technology. Compifi uses broad survey data across industries and requires no data-sharing.
 - [Compifi vs Comprehensive.io](https://compifi.ai/compare/comprehensive/): Comprehensive is a workflow platform for merit cycle routing and manager approvals. Compifi focuses on the data, the analysis and the judgement behind the number.
+- [Compifi vs OpenComp](https://compifi.ai/compare/opencomp/): How Compifi compares with OpenComp on data sources, equity benchmarks, merit planning, advisory and price.
 
 ## Contact
 
